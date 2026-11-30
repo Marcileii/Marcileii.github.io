@@ -34,8 +34,8 @@ Alguns repositórios como ServiceFlow, Budget-MKT e Cloud-Page-Fluxo-Associa-o s
 
 ## Sequenciamento sugerido (não é agendamento nem publicação)
 
-- Terças: escolher dores de SFMC não repetidas, priorizando experiência demonstrável. Tema de chave primária na DE de destino já **agendado para 24/11/2026**.
-- Quintas: alternar cases reais anonimizados de Marketing Cloud com demos/produtos próprios; inicialmente priorizar cases mais próximos da SFMC. Dashboard de Resultados por Jornada já **agendado para 26/11/2026**.
+- Terças: escolher dores de SFMC não repetidas, priorizando experiência demonstrável. Tema de chave primária na DE de destino **publicado em 24/11/2026**. O rascunho RAS-004 de 01/12 aborda rastreamento de contatos após seleção, e não construção de audiência.
+- Quintas: alternar cases reais anonimizados de Marketing Cloud com demos/produtos próprios; inicialmente priorizar cases mais próximos da SFMC. Dashboard de Resultados por Jornada **publicado em 26/11/2026**.
 - Não chamar demo de projeto implantado nem protótipo de software pronto.
 - Sempre verificar repositórios atuais: projetos, READMEs e links podem ter evoluído.
 
