@@ -24,6 +24,8 @@ Para cada tema, confirmar singularidade: problema, diagnóstico, gancho e pergun
 | Dynamic Recommendation Engine | Case corporativo **anonimizado** | AMPscript, SQL, fallback e tracking na personalização de campanhas | https://marcilei.com.br/cases/recommendation-engine/ |
 | ServiceFlow | **Protótipo front-end em evolução** | Conceito de operação para empresas de serviços técnicos; React/Vite | https://marcilei.com.br/cases/serviceflow/ |
 | LeadFlow | **Demo interativa** | Fluxo de lead, qualificação, score e decisão rumo ao CRM | https://marcilei.com.br/demos/leadflow/ |
+
+> **Em avaliação editorial:** post de 03/12/2026 sobre a demo LeadFlow, com link para a demo e para o código-fonte. Status no histórico: `RAS-005` / **RASCUNHO**, não agendado.
 | CRM Pro | **Demo interativa no navegador** | Clientes, pipeline, Kanban, tarefas e painel. Estado local do navegador, não SaaS em produção | https://marcilei.com.br/demos/crm-pro/ |
 | AgendaPro | **Demo interativa no navegador** | Serviços, profissionais, horários, confirmação e área administrativa | https://marcilei.com.br/demos/agendapro/ |
 | Sites/LPs demonstrativos | Demos com **marcas fictícias** | Aurora Estética, Nexo Contábil, Café Atelier, Vista Imóveis e Atlas Studio | https://marcilei.com.br/ |
